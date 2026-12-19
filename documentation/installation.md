@@ -55,8 +55,15 @@ services:
 > database on a given schedule.
 
 Surmai uses SQLite as its database which can be replicated using [Litestream](https://litestream.io/) to an S3
-compatible storage. The following environment variables are required for enabling continuous replication via
-`litestream replicate`.
+compatible storage. With backup enabled:
+
+- When Surmai starts and its data directory has no database, it restores the latest backup from the bucket. On the
+  very first start the bucket is empty and Surmai starts with a new database.
+- While Surmai runs, every change is copied to the bucket within about a second.
+
+To recover a server, start Surmai with the same settings and an empty data directory.
+
+The following environment variables are required for enabling continuous replication via `litestream replicate`.
 
 | Key                               | Description                                              | Default Value |
 |-----------------------------------|----------------------------------------------------------|---------------|
@@ -67,3 +74,18 @@ compatible storage. The following environment variables are required for enablin
 | `SURMAI_DB_BKP_REGION`            | **REQUIRED**: Region for the endpoint                    |               |
 | `SURMAI_DB_BKP_ACCESS_KEY_ID`     | **REQUIRED**: Access key with write access to the bucket |               |
 | `SURMAI_DB_BKP_ACCESS_KEY_SECRET` | **REQUIRED**: Secret associated with the access key      |               |
+
+### Upgrading from Surmai 0.6.3 or earlier
+
+Surmai 0.6.3 and earlier include Litestream 0.3. Later releases include Litestream 0.5, which stores backups in a new
+format. The environment variables stay the same, so nothing needs to change in your configuration.
+
+- **Existing backups keep working.** Litestream 0.5 restores backups made by 0.3.
+- **New backups are written next to the old ones,** in the same bucket path. The old backups are in a `generations`
+  folder, which Litestream leaves in place.
+- **Moving back to Surmai 0.6.3 or earlier** after upgrading is possible, but its Litestream cannot read the new
+  backups. If it ever has to restore, it can only use the backups taken before the upgrade.
+
+> [!NOTE]
+> On ARM servers, such as a Raspberry Pi, backups did not work in Surmai 0.6.3 and earlier, because the image
+> contained Litestream built for x86 machines. Later releases include the right build for each architecture.
