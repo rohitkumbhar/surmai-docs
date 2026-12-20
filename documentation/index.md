@@ -32,3 +32,8 @@ Welcome to the Surmai documentation. Use the links below to navigate through the
 - [User Profile](/documentation/usage/user-profile)
 - [Mobile Apps](/documentation/usage/mobile-apps)
 - [Traveler Profiles](/documentation/usage/traveller-profiles)
+
+## MCP Server
+- [About the MCP Server](/documentation/mcp/)
+- [Administration](/documentation/mcp/administration)
+- [Connecting an Assistant](/documentation/mcp/connecting-an-assistant)

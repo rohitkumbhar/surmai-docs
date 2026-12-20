@@ -25,7 +25,7 @@ features:
   - title: Collaborative
     details: Work together with your fellow travelers to create a seamless travel experience. Share ideas and keep everyone coordinated.
   - title: Available Offline
-    details: Access your travel plans anytime by syncing data to your device, ensuring availability even without internet connection.
+    details: Your trips are saved on your device. Read and change them without a connection, and your changes sync when you are back online.
 
 ---
 

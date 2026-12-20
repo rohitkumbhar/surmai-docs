@@ -47,6 +47,30 @@ services:
 | `SURMAI_ADMIN_PASSWORD` | **REQUIRED**: Password for the administrative user       |               |
 | `PB_DATA_DIRECTORY`     | **REQUIRED**: Data directory set in the volume mapping   |               |
 
+## Serving Surmai over HTTPS
+
+The container serves plain HTTP. Put it behind a reverse proxy that serves HTTPS, such as Caddy, Traefik or nginx,
+before your users rely on it. Besides keeping sign-ins and trip data private on the network, browsers only allow these
+features for a site opened over HTTPS (or at `localhost`):
+
+- saving trip documents on the device for [offline access](/documentation/usage/offline-access),
+- opening Surmai without a connection, and
+- installing Surmai as an [app](/documentation/usage/mobile-apps).
+
+Opened over plain HTTP, Surmai still saves trip details for offline use, but not their documents, and says so on each
+trip.
+
+With Caddy, for example, this is enough for a public domain name, and Caddy gets the certificate itself:
+
+```
+surmai.example.com {
+    reverse_proxy surmai_server:8080
+}
+```
+
+If you turn on the [MCP server](/documentation/mcp/administration), make sure the proxy passes the `Authorization`
+header through, as most do by default.
+
 ## Deploying with backup using Litestream Replication
 
 > [!TIP]
