@@ -122,6 +122,20 @@ export default defineConfig({
           { text: "Mobile Apps", link: "/documentation/usage/mobile-apps" },
         ],
       },
+      {
+        text: "MCP Server",
+        items: [
+          { text: "About", link: "/documentation/mcp/" },
+          {
+            text: "Administration",
+            link: "/documentation/mcp/administration",
+          },
+          {
+            text: "Connecting an Assistant",
+            link: "/documentation/mcp/connecting-an-assistant",
+          },
+        ],
+      },
     ],
 
     footer: {
