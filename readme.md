@@ -15,13 +15,29 @@ Surmai helps users plan and manage their trips with features focused on:
 - **Offline Access**: Sync travel data to your device for availability without internet
 - **Open Source**: Available under MIT license for self-hosting or customization
 
-## Documentation Structure
+## Structure
 
-The documentation is organized into the following sections:
+- `documentation/` has the pages: using Surmai (`usage/`), running a server (`configuration/`) and the MCP server (`mcp/`)
+- `.vitepress/config.ts` has the sidebar. A new page has to be added there
+- `public/screenshots/` has the pictures
 
-- **Installation**: Setup and deployment instructions
-- **Configuration**: Site settings, user management, integrations, and more
-- **User Documentation**: Guides for managing trips, collaboration, and features
+Keep the address of a page when you rename it. Surmai and other sites link to them.
+
+## Working on it
+
+```bash
+npm ci
+npm run docs:dev
+```
+
+Then open `http://localhost:3333`. `npm run docs:build` also reports links to pages that don't exist.
+
+### Screenshots
+
+`<Shot name="home" alt="..." />` shows `public/screenshots/home.webp`, or `home-dark.webp` in dark mode. Its size has to
+be in `.vitepress/theme/shots.json`. Set `width="520px"` for dialogs and phones, and `single` when there is no dark one.
+
+Only use made-up trips and people, with example.com addresses.
 
 ## Contributing
 

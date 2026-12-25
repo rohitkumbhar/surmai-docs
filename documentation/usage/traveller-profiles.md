@@ -1,45 +1,61 @@
 ---
-title: Manage Traveler Profiles
-description: Effortlessly manage and share traveler information across all your trips.
+title: Travelers and passports
+description: Keep passports, loyalty numbers and documents for everyone you travel with
 ---
 
-# Manage Traveler Profiles
+# Travelers and passports
 
-## What are Traveler Profiles?
+A traveler profile keeps what you need when you book for someone: their name as on the passport, passports, other
+numbers and copies of documents. You make it once and add it to any trip.
 
-Traveler Profiles allow you to store and manage essential information for yourself and your fellow travelers in one
-central location. Instead of re-entering details for every new trip, you can create a profile once and easily add it to
-any trip you plan.
+<Shot name="travelers" alt="The profile of a traveler with two passports, one of which expires soon, and a Known Traveler Number" />
 
-## Key Features
+## Add a traveler
 
-- **Centralized Information**: Store passport details, loyalty program numbers, and other essential travel information.
-- **Document Attachments**: Upload and store copies of important documents like visas, vaccination certificates, or
-  identification for quick access during your travels.
-- **Reusable Profiles**: Create a profile once and use it across multiple trips, ensuring information is consistent and
-  easy to find.
+1. Open **Traveler Profiles** in the sidebar and choose **Add traveler**.
+2. Enter their name and email address. The address says who the profile belongs to, so use their own.
 
-## Profile Ownership and Access
+Your own profile is on the same page, and in your [user profile](/documentation/usage/user-profile) under **Travel Info**.
 
-- **Updating Your Own Profile**: To update your personal travel profile, navigate to the **User Profile** page (
-  accessible via your profile icon in the top-right corner) and go to the **Travel Profile** tab.
-- **Managing Other Profiles**: All other traveler profiles you have access to can be managed on the **Travelers** page,
-  which can be found in the sidebar.
-- **Email-Based Profiles**: Each traveler profile is uniquely identified by an email address.
-- **Ownership Transfer**: If you create a profile for someone using their email, you initially own that profile.
-  However, as soon as that person creates their own Surmai account with the same email, ownership of the profile is
-  automatically transferred to them.
-- **Collaborative Management**: You can share a profile with other users by adding them as **Profile Managers**. This
-  allows them to view and edit the profile information, which is particularly useful for families or groups traveling
-  together.
+To put travelers on a trip, choose **Assign travelers** under **Basic Information**.
 
-## Adding Profiles to Trips
+## Passports
 
-Once a traveler profile is created, it can be added to any trip. This ensures that all relevant information and
-documents for that traveler are immediately accessible to anyone with access to the trip details.
+A traveler can have several passports. Numbers are hidden except for the last characters; the eye shows one, and the
+copy button copies it.
 
-::: warning Privacy and Data Security
-Traveler profile data can contain highly personal information. Please note that this information is visible to all site
-administrators. Exercise caution and follow your organization's security guidelines when adding sensitive details to a
-profile.
-:::
+Surmai warns you when a passport runs out before a trip ends, or within six months of coming back, as some countries
+refuse those. If someone has several, it checks the one they would travel on.
+
+> [!NOTE]
+> Surmai does not know which visas or rules apply to your trip. Check those yourself.
+
+## Other numbers and documents
+
+Add fields for anything else, such as a Known Traveler Number or an airline's loyalty number. You can upload copies of
+passports, visas and certificates too.
+
+## Who can see a profile
+
+- whoever made it
+- the **managers** they let help with it
+- the traveler, once they have an account with that email address
+- the administrators of your server
+
+Others on a trip see the traveler's name, not their passports or numbers.
+
+A **manager** can see and edit the whole profile. Add one by email address when you edit the profile. The owner can
+remove a manager at any time.
+
+When someone signs up with the email address of a profile, the profile becomes theirs and you stay on as a manager.
+
+> [!WARNING]
+> That makes the address important. If your server lets anyone sign up without checking their email address, someone
+> else could sign up with it. See
+> [Sign-in and sign-ups](/documentation/configuration/site-configuration#who-can-create-an-account).
+
+## Deleting a profile
+
+A profile with a share in an expense can't be deleted, because nobody could tell afterwards who owes what. Surmai lists
+the expenses to change first. Two profiles for one person can be
+[merged by an administrator](/documentation/configuration/managing-users#merge-duplicate-travelers).

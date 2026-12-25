@@ -1,65 +1,43 @@
 ---
-title: Mobile Applications
-description: Access Surmai on your mobile devices for on-the-go travel planning
+title: Phones and tablets
+description: Install Surmai on Android, iPhone and iPad, without an app store
 ---
 
-# Mobile Applications
+# Phones and tablets
 
-## What is a Progressive Web Application (PWA)?
+Surmai is a web app that you install from the browser, not from an app store. It then has its own icon, opens without
+the browser around it, and starts [without a connection](/documentation/usage/offline-access).
 
-Surmai is available as a Progressive Web Application (PWA) that can be installed on your mobile devices. PWAs are web
-applications that use modern web capabilities to deliver an app-like experience to users. They offer several advantages:
+<div class="shot-row">
+  <Shot name="phone-home" alt="The home page on a phone" width="260px" />
+  <Shot name="phone-trip" alt="A trip on a phone" width="260px" />
+  <Shot name="phone-itinerary" alt="The itinerary on a phone" width="260px" />
+</div>
 
-- **Offline functionality**: PWAs can work offline or with poor network connectivity
-- **Fast loading**: They're optimized for speed and performance
-- **Responsive design**: They work on any device with a supported browser
-- **Regular updates**: Updates happen automatically when you're online
-- **No app store required**: Install directly from your browser
-- **Reduced storage space**: PWAs typically use less storage than native apps
+Your server has to use [HTTPS](/documentation/installation#serving-surmai-over-https) for this.
 
-## Installing Surmai on Your Mobile Device
+## iPhone and iPad
 
-Surmai is not available in traditional app stores. Instead, you can install it directly from your web browser by
-following the platform-specific instructions below.
+1. Open your Surmai address in **Safari**.
+2. Tap **Share**, then **Add to Home Screen**.
+3. Tap **Add**.
 
-### Installing on Android Devices
+## Android
 
-1. Open Google Chrome or Samsung Internet browser on your Android device
-2. Navigate to your Surmai server URL
-3. If a prompt appears suggesting you add the app to your home screen, tap "Install" or "Add to Home Screen"
+1. Open your Surmai address in **Chrome**.
+2. Open the menu (⋮) and choose **Install app** or **Add to Home screen**.
+3. Confirm with **Install**.
 
-If no prompt appears automatically:
+Samsung Internet, Edge and Firefox have a similar entry in their menu.
 
-1. Tap the three-dot menu (⋮) in the upper right corner of Chrome
-2. Select "Install app" or "Add to Home Screen"
-3. Confirm by tapping "Install" or "Add"
-4. The Surmai icon will appear on your home screen or app drawer
+## On a computer
 
-Some Android browsers may have slightly different steps:
+Chrome and Edge show an install button in the address bar.
 
-- In Samsung Internet: Tap menu (≡) → "Add page to" → "Home screen"
-- In Microsoft Edge: Tap menu (…) → "Add to Home screen"
+## Good to know
 
-### Installing on iPhone and iPad (iOS/iPadOS)
-
-1. Open Safari browser on your iOS device (PWA installation is only supported in Safari)
-2. Navigate to your Surmai server URL
-3. Tap the Share button (rectangle with arrow pointing up) at the bottom of the screen
-4. Scroll down and tap "Add to Home Screen"
-5. You can edit the name of the app if desired
-6. Tap "Add" in the upper right corner
-7. The Surmai icon will appear on your home screen
-
-**Note**: On iOS, PWAs must be installed through Safari. Chrome, Firefox, and other browsers on iOS will not support the
-full PWA installation process.
-
-## Using the Surmai PWA
-
-Once installed, the Surmai PWA will function much like a native app:
-
-- It will have its own icon on your home screen
-- It will open in full-screen mode without browser navigation controls
-- It may support push notifications (if enabled)
-- It can work offline or with limited connectivity for certain features
-
-For the best experience, ensure your device is running a recent version of its operating system and browser.
+- **Updates come by themselves.** Surmai reloads into the new version when you are not in the middle of something.
+- **Text size** can be set for each device under **User Profile → Preferences**. It is a little larger on phones and
+  tablets to begin with.
+- **[Notifications](/documentation/usage/notifications)** on an iPhone or iPad only work in the installed app.
+- **Before you travel,** open the installed app once while you are online, so that your trips are saved in it.

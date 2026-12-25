@@ -1,32 +1,23 @@
 ---
-title: Loading Datasets
-description: Import and manage datasets to enhance your Surmai experience
+title: Datasets
+description: Load the places, airports and airlines that Surmai searches
 ---
 
 # Datasets
 
-Surmai includes three pre-configured reference datasets:
+Surmai comes with three lists. They are not loaded by themselves, so that a new server starts quickly.
 
-- **World Airports**: Contains airport data including codes, locations, and other relevant information. Credit [OurAirports](https://ourairports.com/data/)
-- **World Airlines**: Contains airline data including codes, names, and other relevant information. Credit [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database)
-- **World Places**: Contains geographical location data including cities, countries, and timezone information. Credit [dotmarn/Airlines](https://github.com/dotmarn/Airlines)
+<Shot name="settings-datasets" alt="The Datasets page, with 150,358 places, 6,365 airports and 1,224 airlines loaded" />
 
-These datasets are static reference data that require manual activation. While Surmai functions without these datasets,
-they provide essential reference data that enhances application functionality. For example, the World Places dataset
-provides timezone information necessary for accurate calendar exports.
+| Dataset | What it is used for | Source |
+|---|---|---|
+| **World Places** | Destinations, their time zones and their position on a map | [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database) |
+| **World Airports** | Airports in flight forms, their time zones, and the distance flown | [OurAirports](https://ourairports.com/data/) |
+| **World Airlines** | Airlines in flight forms | [dotmarn/Airlines](https://github.com/dotmarn/Airlines) |
 
-## Dataset Integration
+Open **Site Settings → Datasets** and select the button next to each one. The places can take a few minutes.
 
-The datasets are packaged with the application but not automatically loaded into the database to optimize initial
-deployment performance and allow administrators to selectively enable required datasets.
+Load all three, ideally before the first trip. Without them there is nothing to search, and Surmai knows the time zone
+of fewer bookings.
 
-## Loading Datasets
-
-To activate the datasets:
-
-1. Sign in with administrator credentials
-2. Navigate to the Settings page
-3. Select the "Datasets" tab
-4. Click the "Load..." button for each dataset you wish to activate
-
-**Note**: If a dataset has already been loaded, the corresponding "Load..." button will not be displayed.
+**Reload Places** updates the list when a new version of Surmai brings a newer one.

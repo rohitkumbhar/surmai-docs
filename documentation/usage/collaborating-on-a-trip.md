@@ -1,39 +1,45 @@
 ---
-title: Collaborating on a Trip
-description: Work together with fellow travelers to create a seamless travel experience
+title: Sharing a trip
+description: Invite people to plan a trip with you, and see who has access
 ---
 
-# Collaborating on a Trip
+# Sharing a trip
 
-## What is Trip Collaboration?
+## Who can do what
 
-Trip Collaboration allows multiple people to work together on planning a trip in Surmai. This feature keeps all trip information in one centralized location, making it easy for everyone involved to access and contribute to the planning process.
+| | See the trip | Tick their own list entries | Change anything |
+|---|---|---|---|
+| **Owner** | Yes | Yes | Yes |
+| **Collaborator** | Yes | Yes | Yes |
+| **Traveler with an account** | Yes | Yes | No |
 
-## Benefits of Collaboration
+A **collaborator** can do what you can: edit and delete bookings, invite others, and delete the trip. Invite people you
+trust with that.
 
-- **Centralized information**: All trip details are stored in one place, eliminating the need to forward emails
-- **Chronological organization**: Information is presented in a logical, time-based order
-- **Equal access**: All collaborators have the same level of access to trip details
-- **Simplified planning**: Everyone can find and contribute to any aspect of the trip
+A **traveler** is someone who goes on the trip. If they have an account with the email address of their
+[traveler profile](/documentation/usage/traveller-profiles), they can see the trip, with its documents and costs.
 
-## Inviting Collaborators
+## Invite someone
 
-To invite others to collaborate on your trip:
+1. Open the trip and choose **Share**.
+2. Enter their email address and a short message, and choose **Send Invitation**.
 
-1. Navigate to the trip details page
-2. Open the **Basic Information** section
-3. Click on the **Action** menu
-3. Select **Collaborators**
-4. Enter the email address of the person you wish to invite along with a brief message
-5. The system will send an invitation that they can accept or decline
+<Shot name="invite" width="620px" alt="The window to invite someone, with an email address and a message" />
 
-Once accepted, collaborators will have full access to view and edit all trip information.
+They find it under **Invitations** in Surmai, and get an email if your server can
+[send one](/documentation/configuration/setting-up-email). If it can't, Surmai says so, and you have to tell them
+yourself. They need an account with the address you invited.
 
-## Important Notes
+An invitation is valid for one week.
 
-- **Administrator settings**: If email functionality is not enabled on your server, you will receive an invitation link instead of an automatic email
-- **Sharing invitations**: Each invitation is unique to a specific email address and cannot be shared among multiple people
-- **Access level**: All collaborators currently receive full access to the trip details
-- **Invitation status**: Collaborators must accept the invitation before they can access the trip
+## See who has access
 
-For the best planning experience, invite all necessary collaborators early in the trip planning process to ensure everyone has access to the information they need.
+**Collaborators**, under **Basic Information**, lists everyone who can edit the trip and the invitations that are still
+open. Select the ✕ next to a name to remove a person, or to cancel an invitation.
+
+Someone you remove no longer sees the trip. What they downloaded or printed before stays with them.
+
+## When two people change the same thing
+
+The last change counts. Changes made without a connection are different: Surmai never overwrites with those, and asks
+which version to keep. See [Offline access](/documentation/usage/offline-access#when-someone-else-changed-the-same-thing).

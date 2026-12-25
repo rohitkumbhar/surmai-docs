@@ -1,63 +1,66 @@
 ---
-title: Import Bookings from Email
-description: Configure AI-powered email parsing to automatically import transportation, lodging, and activity reservations
+title: Email import
+description: Turn forwarded booking confirmations into bookings with an AI model of your choice
 ---
 
-# Import Bookings from Email
+# Email import
 
-This feature enables automatic extraction and import of transportation, lodging, and activity reservations from a configured IMAP email account. The system uses an LLM to parse email content and identify booking information.
+People forward a booking confirmation to a mailbox you choose. Surmai reads it with an AI model, and adds the flights,
+stays, cars, parking and activities it finds to the right trip.
 
-## Overview
+> [!NOTE]
+> The AI provider gets the whole text of these emails. With a model on your own machine, such as one in
+> [Ollama](https://ollama.com), they stay with you. Otherwise, read what the provider does with your data first.
 
-The import process operates as follows:
+## 1. Set up the AI provider
 
-1. A scheduled job connects to the configured IMAP server every 15 minutes
-2. Fetches unread emails from the Inbox
-3. Filters emails by recipient address if configured
-4. Validates the sender against registered Surmai users
-5. Extracts booking information via LLM analysis
-6. Matches bookings to active trips where the sender is a collaborator
-7. Creates corresponding transportation, lodging, or activity entries
-8. Marks processed emails as read
+Open **Site Settings → AI provider**, turn it on, and enter:
 
-Manual triggers are available via the "Import Booking" button in the administrative interface. Error logs are accessible through the [Pocketbase Admin Portal](./using-pocketbase-admin-portal.md).
+<Shot name="settings-ai" alt="The AI provider settings, with an endpoint, a key and a model" />
 
-## AI Model Configuration
+- **Endpoint URL:** the address of any service that works like OpenAI's API, such as `http://ollama:11434/v1`
+- **API Key:** if the service needs one
+- **Model:** a model that follows instructions, with enough context for a long email
 
-The feature requires an OpenAI-compatible API endpoint:
+**Test Prompt** checks that it answers. Email import only works while the provider is on.
 
-| Parameter | Description |
-|-----------|-------------|
-| API Endpoint | URL of the LLM provider (e.g., `http://<host>:11434/v1`) |
-| API Key | Authentication credential for the endpoint |
-| Model Name | Instruct model name (e.g., `llama3:latest`, `gpt-4o-mini`) |
+## 2. Connect a mailbox
 
-Recommended models include basic instruct models with sufficient context window for parsing confirmation emails. The "Test Prompt" feature verifies connectivity and integration.
+Open **Site Settings → Email import**, turn it on, and enter the IMAP server, port (usually 993), user name and password.
 
-## IMAP Settings
+<Shot name="settings-email-import" alt="The Email import settings, with a mail server, a user name and a recipient address" />
 
-The system connects to the email server using IMAP:
+- **Recipient Email Address** limits the import to emails sent to that address. Use it when the mailbox gets other email
+  too, for example with an address such as `trips+surmai@example.com`.
+- **Test Connection** checks the mailbox.
+- **Import Bookings** runs it now. Otherwise Surmai looks for unread emails every 15 minutes.
 
-| Parameter | Description |
-|-----------|-------------|
-| IMAP Server | Hostname of the mail server |
-| IMAP Port | Communication port (typically 993 for SSL) |
-| Username | Mailbox authentication username |
-| Password | Mailbox authentication password |
-| Recipient Address | Filter for specific email addresses (optional). Applies to To, Cc, and Bcc fields. Useful for plus-addressed email routing. |
+> [!WARNING]
+> **Your mail server has to check who sent an email.** Surmai adds bookings to the trips of the user in the From line,
+> and does not check that they really sent it. Use a mailbox that rejects emails failing DMARC, or moves them out of the
+> inbox. Otherwise anyone who knows its address can add bookings to someone's trip.
 
-## Limitations
+## 3. Try it
 
-The accuracy of booking extraction depends on:
-- **Email content quality**: Plain text emails with clear booking details perform best. HTML-heavy emails, images, or emails with complex layouts may produce incomplete or inaccurate results.
-- **Model capability**: Different models vary in their ability to parse unstructured email content. Testing with your specific email formats is recommended before production use.
+**Test the assistant with an email**, on the same page, shows what Surmai would import from a text you paste, without
+adding anything. Models differ a lot, so try a few of the emails you usually get.
 
-This feature is best suited as a starting point for manual review rather than fully automated import.
+## 4. Tell people
 
-## Privacy Considerations
+Give them the address, and tell them to forward confirmations **from the email address of their Surmai account**. They
+get a [notification](/documentation/usage/notifications) about the result.
 
-This feature transmits email content to the configured LLM provider for parsing. Review the provider's data handling policies before enabling. For self-hosted deployments, local LLM instances (e.g., Ollama) keep data within the infrastructure.
+## How a booking finds its trip
 
-## User Communication
+Surmai adds it to a trip that covers its dates, and that the sender owns or can edit. If there is none, nothing is added
+and the sender is told. They can create the trip and send the email again.
 
-Users will not automatically receive notification of this feature. Administrators must communicate which email address to forward booking confirmations.
+## If something is wrong
+
+- **Nothing happens.** Check that the AI provider is on, that the email is unread and in the inbox, and that the sender
+  has an account with that address.
+- **Details are missing or wrong.** Try a larger model. Emails that are mostly pictures are hard to read.
+- **Times are off.** Surmai keeps the local time that the email gives. If the model changes it, the test page shows so.
+
+Text in an email is treated as content, never as instructions for the model, and Surmai checks the answer before it uses
+it. Still, look over what was added before you rely on it.

@@ -1,101 +1,65 @@
 ---
-title: Managing Trips
-description: Create, organize, and manage your travel itineraries in Surmai
+title: Planning a trip
+description: Create a trip, and add transportation, lodging, activities and documents
 ---
 
-# Managing Trips in Surmai
+# Planning a trip
 
-## What is a Trip in Surmai?
+## Create a trip
 
-A trip in Surmai is a comprehensive travel plan organized into four main components:
+Select **New Trip** on the home page, or press `N`. A trip needs a name, at least one destination, and its dates. You
+can add who is going and a budget now or later.
 
-- **Basic Information**: Essential details about your trip
-- **Transportation**: Travel arrangements to and from destinations
-- **Lodging**: Accommodations during your stay
-- **Activities**: Events and experiences planned for your trip
+## Add your bookings
 
-These components work together to create a complete travel itinerary that's easy to manage and access.
+The **Organization** tab has everything that is booked or planned.
 
-## Creating a New Trip
+<Shot name="trip" alt="The Organization tab of a trip, with a row for each booking and a button for each kind to add" />
 
-To begin planning your journey:
+| Section | What you can add |
+|---|---|
+| **Transportation** | Flight, train, bus, car, boat, bike, car rental, parking |
+| **Lodging** | Hotel, rental, home, camp site |
+| **Activities** | Anything you do there, from a museum to a dinner |
 
-1. Select the **New Trip** option
-2. Fill in the basic information requested in the form
-3. Access the trip details page to customize each section of your trip
+Select a button, such as **Flight**, and fill in the form:
 
-## Managing Trip Components
+<Shot name="add-flight" width="520px" alt="The form for a new flight, with its number, airports, times, airline, seats, cost, travelers and attachments" />
+
+- **Flight Number** can fill in the airports and the airline, if your server
+  [looks up flights](/documentation/configuration/third-party-integrations).
+- **Cost** is also added to the trip's [expenses](/documentation/usage/expense-tracking).
+- **Travelers** says who a booking is for. Leave it empty when it is for everyone.
+- **Attachments** keeps the ticket or confirmation with the booking.
+
+Each row has buttons to edit and delete it. **⋯** has the rest, such as duplicating it.
 
 > [!TIP]
-> You can also forward your confirmation email to an email address configured by your 
-> administrator. For example, on  [Surmai Go](/documentation/surmai-go), you can forward the 
-> confirmation email to `assistant@surmai.app` to add the booking to your trip.
-> 
-> If you are an administrator, you can also configure [importing bookings from email](/documentation/configuration/importing-booking-from-email) to 
-> automate the process of adding bookings to your trip.
+> Your server may be able to read booking emails. Forward a confirmation to the address your administrator gives you, and
+> Surmai adds it to the trip with those dates. On [Surmai Go](/documentation/surmai-go) that is `assistant@surmai.app`,
+> from the email address of your account. Check what it added: it can get things wrong.
 
-### Basic Information
+## Times are local
 
-The Basic Information section serves as the foundation of your trip and allows you to:
+Enter every time as it is on the ticket, in the local time of the place. Surmai shows it the same way wherever you are,
+so a flight that lands at 18:48 always says 18:48.
 
-- Edit initial trip details like dates and destinations
-- Access additional options through the **Actions** menu, including [inviting collaborators](collaborating-on-a-trip.md)
-- Add a cover image that will appear on the All Trips page
+Surmai finds the time zone of a booking from its airport, address or destination, and uses it for countdowns and for your
+[calendar](/documentation/usage/calendar-integration).
 
-### Transportation
+## Documents
 
-The Transportation section helps you organize all travel arrangements by allowing you to:
+The **Attachments** tab collects the documents of every booking and expense, and you can upload more there. Select one to
+read it, with zoom for PDFs. The pencil renames it.
 
-- Add, update, or remove transportation details
-- Specify origin and destination information
-- Set departure and arrival times
-- Include important metadata such as confirmation codes or flight numbers
-- Track costs associated with each transportation segment
-- Attach relevant documents (which will also appear in the Attachments tab)
+<Shot name="attachments" alt="A PDF attachment opened in Surmai, with buttons to download it and to zoom" />
 
-### Lodging
+Only people who can see the trip can open its documents.
 
-The Lodging section helps you manage your accommodations by allowing you to:
+## Edit, picture and delete
 
-- Add, update, or remove hotel bookings and other accommodations
-- Specify the name and address of each lodging location
-- Set check-in and check-out times
-- Include important details like confirmation codes
-- Track costs associated with each stay
-- Attach relevant documents (which will also appear in the Attachments tab)
+**Edit Trip** changes the name, dates, destinations, travelers and budget. **⋯** next to it has:
 
-### Activities
-
-The Activities section helps you plan your experiences by allowing you to:
-
-- Add, update, or remove planned activities
-- Include a name and description for each activity
-- Specify the location address
-- Set start and end times
-- Track costs associated with each activity
-- Attach relevant documents (which will also appear in the Attachments tab)
-
-## Additional Trip Features
-
-### Notes
-
-The Notes tab provides a space for free-form information that doesn't fit into the structured sections. Use this area to
-record any additional details, reminders, or ideas related to your trip.
-
-### Itinerary
-
-The Itinerary tab brings all your trip information together in a chronological view. This provides a day-by-day overview
-of your entire journey, making it easy to visualize your complete travel plan.
-
-### Attachments
-
-The Attachments tab collects all documents added throughout your trip planning in one convenient location. This provides
-easy access to important files without having to navigate to the specific section where they were originally added.
-
-## Tips for Effective Trip Management
-
-- Start by entering basic information, then build out your trip with transportation, lodging, and activities
-- Use the Itinerary view to identify any gaps or conflicts in your schedule
-- Regularly update your trip details as plans change or are confirmed
-- Take advantage of the Notes section for information that doesn't fit elsewhere
-- Check the Attachments tab to ensure all important documents are properly uploaded
+- **Cover Image:** the picture shown with the trip
+- **Save for offline:** keeps a past trip on this device; see [Offline access](/documentation/usage/offline-access)
+- **Delete:** removes the trip with everything in it, for everyone it is shared with

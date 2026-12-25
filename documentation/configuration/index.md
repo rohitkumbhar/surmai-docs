@@ -1,17 +1,48 @@
 ---
-title: Configuring Surmai
-description: Learn how to configure and manage your Surmai instance
+title: Site settings
+description: What every section of the site settings is for
 prev:
-  text: 'Installation'
-  link: '/documentation/installation'
-
+  text: 'Backups and upgrades'
+  link: '/documentation/backups-and-upgrades'
 next:
-  text: 'Site Configuration'
+  text: 'Sign-in and sign-ups'
   link: '/documentation/configuration/site-configuration'
 ---
 
-# Configuring Surmai
+# Site settings
 
-Most of the configuration required to manage your Surmai instance is available through the `Settings` page. However, the
-Pocketbase Administration site is also available.
+Sign in as the administrator and select the gear in the sidebar. Only administrators see it.
 
+| Section | What it is for |
+|---|---|
+| **People** | |
+| Users | [Invite and remove people, reset a password](/documentation/configuration/managing-users) |
+| Travelers | [Merge or delete traveler profiles](/documentation/configuration/managing-users#traveler-profiles) |
+| Sign-in & email | [Who can sign in, and how](/documentation/configuration/site-configuration), and the [mail server](/documentation/configuration/setting-up-email) |
+| Announcements | [A message to everyone](/documentation/configuration/managing-users#announcements) |
+| **Data & services** | |
+| Datasets | [Places, airports and airlines](/documentation/configuration/loading-datasets) |
+| Notifications | [Notifications on phones and computers](/documentation/configuration/notifications) |
+| **Integrations** | |
+| Flights | [Flight routes, status and alerts](/documentation/configuration/third-party-integrations#flights) |
+| Maps | [Where map images come from](/documentation/configuration/third-party-integrations#maps) |
+| **Assistant** | |
+| AI provider | [The language model that reads booking emails](/documentation/configuration/importing-booking-from-email#_1-set-up-the-ai-provider) |
+| Email import | [Bookings from a mailbox](/documentation/configuration/importing-booking-from-email) |
+| MCP Server | [Let people connect an AI assistant](/documentation/mcp/administration) |
+
+A few things can only be changed in the
+[PocketBase dashboard](/documentation/configuration/using-pocketbase-admin-portal).
+
+## What leaves your server
+
+Surmai has no tracking. These are the outside services it uses:
+
+| Service | What it gets | When |
+|---|---|---|
+| [ExchangeRate-API](https://www.exchangerate-api.com) | Nothing about your trips | Once a day |
+| Map images, from OpenStreetMap unless you change it | The area someone looks at, and their IP address | When someone opens a map |
+| Flight provider | The flight number, and with FlightAware the date | Only if you turn it on |
+| AI provider | The booking emails people send | Only if you turn it on |
+| Push services of browser makers | An encrypted message and the time | Only if you turn it on |
+| AI assistants (MCP) | The trips of the person who connects one | Only if you turn it on, and they connect one |
