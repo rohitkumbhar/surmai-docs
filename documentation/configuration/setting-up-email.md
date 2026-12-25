@@ -1,27 +1,27 @@
 ---
-title: SMTP Settings
-description: Configure email settings for notifications and user communications
+title: Mail server
+description: Let Surmai send invitations, verification emails and password resets
 ---
 
-# SMTP Configuration
+# Mail server
 
-The SMTP configuration section provides system administrators with controls for configuring email notification services.
-This functionality enables the Surmai to send automated communications to users.
+Surmai works without a mail server. With one, it can send:
 
-## Email Notification System
+- invitations to the site and to trips
+- links to verify an email address
+- links to reset a forgotten password
 
-The SMTP server integration supports the following notification types:
+Turn on **SMTP Settings** under **Site Settings → Sign-in & email**.
 
-- Authentication event notifications
-- Password reset communications
-- User invitation emails
+| Setting | What to enter |
+|---|---|
+| **Sender Name** and **Sender Address** | Who the emails come from |
+| **Application URL** | The address of your site, such as `https://surmai.example.com`. Links in emails start with it. |
+| **Host** and **Port** | Your mail server. The port is often 587. |
+| **Username** and **Password** | The account to send with |
+| **Auth Method** | How your mail server wants to be signed in to |
+| **TLS Encryption** | On, unless your server can't |
+| **Local Server Name** | The domain name of your Surmai server. Only needed when the mail server refuses `localhost`, as Gmail's relay does. |
 
-## Configuration Parameters
-
-**Basic Settings:**
-
-- **SMTP Server**: Hostname or IP address of the mail server
-- **Port**: Communication port for the SMTP service (typically 25, 465, or 587)
-- **Authentication**: Username and password credentials for the mail server
-- **Encryption**: TLS/SSL configuration options for secure transmission
-- **Local Server Name**: This is the fully qualified domain name for the surmai server, specifically, EHLO/HELO domain for SMTP. Some SMTP servers, such as the Gmail SMTP-relay, requires a proper domain name in the inital EHLO/HELO exchange and will reject attempts to use localhost.
+Save, then choose **Send test email**. If it does not arrive, look in the spam folder first and then in the
+[logs](/documentation/configuration/using-pocketbase-admin-portal#logs).

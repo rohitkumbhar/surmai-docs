@@ -1,28 +1,29 @@
 ---
-title: MCP Server Administration
+title: MCP server administration
 description: Turn on the MCP server, choose what assistants may do and how long their tokens last
 prev:
-  text: 'MCP Server'
+  text: 'MCP server'
   link: '/documentation/mcp/'
 next:
-  text: 'Connecting an Assistant'
+  text: 'Connecting an assistant'
   link: '/documentation/mcp/connecting-an-assistant'
 ---
 
-# MCP Server Administration
+# MCP server administration
 
 The MCP server is **off** by default. While it is off, users cannot create tokens, and tokens they already have stop
 working.
 
-## Turning on the MCP Server
+## Turning it on
 
-1. Sign in as the administrator and open **Site Settings**.
-2. Open the **Assistant** tab.
-3. Under **MCP Server**, turn on **Allow AI assistants to connect**.
+1. Sign in as the administrator and open **Site Settings → MCP Server**.
+2. Turn on **Allow AI assistants to connect**.
+
+<Shot name="settings-mcp" alt="The MCP Server settings, with assistants allowed to connect and to make changes, and tokens that last at most a year" />
 
 Users can then create their own tokens on their profile; see
 [Connecting an Assistant](/documentation/mcp/connecting-an-assistant). That page in the app also shows each user the
-endpoint address and an example client configuration.
+address to connect to.
 
 Turning the server off stops every token from working straight away. Tokens start working again when it is turned back
 on.
@@ -30,7 +31,7 @@ on.
 ## Letting assistants make changes
 
 By default assistants can only read. Turn on **Allow assistants to make changes** to also offer tools that add
-expenses and notes to trips. Even then, only tokens that their users created as **Read and make changes** get these
+expenses, notes, activities and list entries, and that tick list entries. Even then, only tokens that their users created as **Read and make changes** get these
 tools, and only for trips those users can edit.
 
 ::: warning Shared trips and prompt injection

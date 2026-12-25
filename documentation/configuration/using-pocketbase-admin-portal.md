@@ -1,80 +1,44 @@
 ---
-title: Using PocketBase Administration Portal
-description: Access and use the Pocketbase admin portal for advanced configuration
+title: PocketBase dashboard
+description: Logs, backups and settings that are not in Surmai itself
 ---
 
-# PocketBase Administration Portal
+# PocketBase dashboard
 
-## Overview
+Surmai is built on [PocketBase](https://pocketbase.io/), which has a dashboard of its own. You rarely need it. It is for
+[backups](/documentation/backups-and-upgrades), logs, and a few settings that Surmai does not show.
 
-[PocketBase](https://pocketbase.io/) serves as the backend database and authentication system for Surmai. It provides a comprehensive
-administration portal that enables system administrators to perform advanced configuration, maintenance, and monitoring
-operations. This interface exposes database management capabilities, authentication settings, and system diagnostics
-that complement the standard Surmai administrative interface.
+## Open it
 
-## Accessing the Administration Portal
+Go to `https://surmai.example.com/_/`, with your own address, and sign in with `SURMAI_ADMIN_EMAIL` and
+`SURMAI_ADMIN_PASSWORD` from your compose file.
 
-The PocketBase administration portal is accessible through a dedicated URL endpoint within your Surmai deployment:
+If you see Surmai instead, the installed app got in the way. Use a private window.
 
-```
-https://<surmai.server.domain>/_/
-```
+> [!TIP]
+> Nobody needs this page to use Surmai. You can block `/_/` in your reverse proxy and only open it from your own network.
 
-**Access Requirements:**
+## Logs
 
-- Replace `<surmai.server.domain>` with your actual deployment domain
-- Ensure your network configuration permits access to this endpoint
-- For security purposes, consider restricting access to this endpoint through network controls
-- You may need to use a different browser or Private Browsing / Incognito Mode to work around browser cache.
+**Logs** shows what the server did, with errors. Search for the name of a job to see its runs:
 
-## Authentication
+| Job | What it does |
+|---|---|
+| `SyncCurrencyDataJob` | Gets the exchange rates |
+| `ImportBookingsFromEmailJob` | Reads the mailbox |
+| `FollowFlightsJob` | Follows flights for alerts |
 
-Access to the PocketBase administration portal requires administrative credentials that are configured during the
-initial deployment process.
+## Backups
 
-**Authentication Details:**
+**Settings → Backups**. See [Backups and upgrades](/documentation/backups-and-upgrades#pocketbase-backups).
 
-- **Username**: Value specified in the `SURMAI_ADMIN_USER` environment variable
-- **Password**: Value specified in the `SURMAI_ADMIN_PASSWORD` environment variable
-- **Configuration Location**: These variables are defined in the `docker-compose.yaml` file
+## More than one sign-in provider
 
-## Administrative Functions
+Surmai's own page sets up one OAuth2 provider. For more, open the `users` collection, then its options, and add them
+under **OAuth2**.
 
-### OAuth2 Provider Configuration
+## Changing data
 
-The PocketBase administration portal enables configuration of multiple OAuth2 identity providers beyond the default
-provider configured in the standard Surmai interface.
-
-### Database Management
-
-The administration portal provides direct access to the underlying database structure and content, enabling advanced
-data management operations.
-
-**Available Operations:**
-
-- **Schema Management**: View and modify database collections and fields
-- **Data Manipulation**: Create, read, update, and delete records directly
-- **Query Execution**: Run custom queries for complex data operations
-- **Index Management**: Optimize database performance through index configuration
-
-### System Logging and Diagnostics
-
-The administration portal provides access to comprehensive system logs that facilitate troubleshooting and performance
-monitoring.
-
-**Logging Capabilities:**
-
-- **API Request Logs**: Track incoming and outgoing API requests
-- **Authentication Events**: Monitor user authentication attempts and sessions
-- **Error Reporting**: Identify and diagnose application errors
-
-### Backup and Recovery
-
-The administration portal enables manual backup operations to ensure data safety and facilitate disaster recovery
-procedures.
-
-**Backup Functionality:**
-
-- **Manual Backups**: Create on-demand backups of the entire database
-- **Export Options**: Generate portable database exports in various formats
-- **Restoration Interface**: Restore from previous backups when necessary
+> [!CAUTION]
+> You can edit any record here, and nothing stops you from breaking a trip. Make a backup first, and leave the
+> collections themselves alone: a later version of Surmai expects them the way it made them.

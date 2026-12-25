@@ -1,39 +1,41 @@
 ---
 title: Documentation
-description: Navigate through Surmai's comprehensive documentation
+description: How to use Surmai, and how to run your own server
 ---
 
-# Surmai Documentation
+# Documentation
 
-Welcome to the Surmai documentation. Use the links below to navigate through the documentation.
+Surmai keeps everything about a trip in one place: flights, places to stay, plans, documents, expenses and notes.
 
-## General
-- [About](/documentation/about)
-- [Installing Surmai](/documentation/installation)
-- [Surmai Go](/documentation/surmai-go)
-- [Screenshots](/documentation/screenshots)
+<Shot name="trip" alt="A trip to Costa Rica in Surmai, with its destinations, budget, travelers, flights, cars and hotels" />
 
-## Configuration
-- [Site Configuration](/documentation/configuration/site-configuration)
-- [Managing Users](/documentation/configuration/managing-users)
-- [SMTP Settings](/documentation/configuration/setting-up-email)
-- [Datasets](/documentation/configuration/loading-datasets)
-- [Integrations](/documentation/configuration/third-party-integrations)
-- [Pocketbase Administration](/documentation/configuration/using-pocketbase-admin-portal)
-- [Import Bookings From Emails](/documentation/configuration/importing-booking-from-email)
+## New to Surmai?
 
-## User Documentation
-- [Managing Trips](/documentation/usage/managing-trips)
-- [Collaboration](/documentation/usage/collaborating-on-a-trip)
-- [Offline Access](/documentation/usage/offline-access)
-- [Calendar](/documentation/usage/calendar-integration)
-- [Expense Tracking](/documentation/usage/expense-tracking)
-- [Import/Export](/documentation/usage/import-export-trip)
-- [User Profile](/documentation/usage/user-profile)
-- [Mobile Apps](/documentation/usage/mobile-apps)
-- [Traveler Profiles](/documentation/usage/traveller-profiles)
+- [Take a look around](/documentation/screenshots) in pictures, or try the [demo](https://demo.surmai.app).
+- [Install it](/documentation/installation) on your own server, or use [Surmai Go](/documentation/surmai-go), the
+  managed version.
+- [Find your way around](/documentation/usage/finding-your-way), then [plan your first trip](/documentation/usage/managing-trips).
 
-## MCP Server
-- [About the MCP Server](/documentation/mcp/)
-- [Administration](/documentation/mcp/administration)
-- [Connecting an Assistant](/documentation/mcp/connecting-an-assistant)
+## Using Surmai
+
+| I want to | Read |
+|---|---|
+| Add flights, hotels and activities | [Planning a trip](/documentation/usage/managing-trips) |
+| Keep to-do and packing lists | [Lists and notes](/documentation/usage/lists-and-notes) |
+| See, print or export the plan day by day | [Itinerary, PDF and calendar](/documentation/usage/calendar-integration) |
+| Track what a trip costs | [Expenses](/documentation/usage/expense-tracking) |
+| Plan with other people | [Sharing a trip](/documentation/usage/collaborating-on-a-trip) |
+| Keep passports and loyalty numbers | [Travelers and passports](/documentation/usage/traveller-profiles) |
+| Hear about gate changes and invitations | [Notifications](/documentation/usage/notifications) |
+| Use Surmai on a plane | [Offline access](/documentation/usage/offline-access) |
+| Put Surmai on a phone | [Phones and tablets](/documentation/usage/mobile-apps) |
+
+## Running a server
+
+| I want to | Read |
+|---|---|
+| Know what each setting is for | [Site settings](/documentation/configuration/) |
+| Decide who can sign in | [Sign-in and sign-ups](/documentation/configuration/site-configuration) |
+| Add bookings by forwarding an email | [Email import](/documentation/configuration/importing-booking-from-email) |
+| Connect Claude or another AI assistant | [MCP server](/documentation/mcp/) |
+| Back up, or update to a new version | [Backups and upgrades](/documentation/backups-and-upgrades) |

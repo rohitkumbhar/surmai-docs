@@ -1,6 +1,68 @@
-@media (min-width: 960px) {
-    .VPHero .VPImage.image-src {
-        max-width: 500px;
-        max-height: 500px;
-    }
+/* The colours of the app's default theme */
+:root {
+  --vp-c-brand-1: #4a587c;
+  --vp-c-brand-2: #5b6a90;
+  --vp-c-brand-3: #5b6a90;
+  --vp-c-brand-soft: rgba(91, 106, 144, 0.14);
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+}
+
+.dark {
+  --vp-c-brand-1: #aebbdc;
+  --vp-c-brand-2: #8c9bc2;
+  --vp-c-brand-3: #5b6a90;
+  --vp-c-brand-soft: rgba(140, 155, 194, 0.18);
+}
+
+/* Screenshots */
+.shot {
+  margin: 24px auto;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  cursor: zoom-in;
+}
+
+.shot figcaption {
+  margin-top: 8px;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+html:not(.dark) .shot img.shot-dark,
+html.dark .shot img.shot-light {
+  display: none;
+}
+
+.shot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.shot-row .shot {
+  flex: 1 1 200px;
+  margin: 12px 0;
+}
+
+.home-shot {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px 32px;
+}
+
+.home-shot .shot {
+  margin: 0;
+}
+
+.home-shot .shot img {
+  box-shadow: 0 16px 48px rgba(20, 30, 60, 0.16);
 }

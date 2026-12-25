@@ -1,0 +1,130 @@
+{
+  "access-token": [
+    1920,
+    1080
+  ],
+  "add-flight": [
+    1170,
+    1080
+  ],
+  "attachments": [
+    1920,
+    1200
+  ],
+  "conflict": [
+    930,
+    521
+  ],
+  "expenses": [
+    1920,
+    1290
+  ],
+  "flight-day-trip": [
+    1920,
+    960
+  ],
+  "flight-day": [
+    1920,
+    960
+  ],
+  "home": [
+    1920,
+    1455
+  ],
+  "invite": [
+    1482,
+    642
+  ],
+  "itinerary": [
+    1920,
+    1500
+  ],
+  "jump": [
+    1920,
+    930
+  ],
+  "lists": [
+    1920,
+    1620
+  ],
+  "notifications": [
+    1920,
+    840
+  ],
+  "offline": [
+    1920,
+    930
+  ],
+  "phone-home": [
+    780,
+    1600
+  ],
+  "phone-itinerary": [
+    780,
+    1600
+  ],
+  "phone-lists": [
+    780,
+    1600
+  ],
+  "phone-trip": [
+    780,
+    1600
+  ],
+  "preferences": [
+    1920,
+    1290
+  ],
+  "printed-itinerary": [
+    935,
+    1210
+  ],
+  "settings-ai": [
+    1920,
+    1020
+  ],
+  "settings-datasets": [
+    1920,
+    930
+  ],
+  "settings-email-import": [
+    1920,
+    1290
+  ],
+  "settings-flights": [
+    1920,
+    1080
+  ],
+  "settings-mcp": [
+    1920,
+    1080
+  ],
+  "settings-sign-in": [
+    1920,
+    1290
+  ],
+  "settings-travelers": [
+    1920,
+    1140
+  ],
+  "settings-users": [
+    1920,
+    1080
+  ],
+  "split-expense": [
+    930,
+    1086
+  ],
+  "travel-board": [
+    1920,
+    1770
+  ],
+  "travelers": [
+    1920,
+    1080
+  ],
+  "trip": [
+    1920,
+    1695
+  ]
+}

@@ -5,6 +5,8 @@ export default defineConfig({
   title: "Surmai",
   description: "Travel Planning Made Easy",
   // base: '/surmai-docs/', only needed if not publishing on the root domain
+  // About this repository, not part of the site
+  srcExclude: ["readme.md"],
   head: [["link", { rel: "icon", href: "/logo.svg" }]],
   transformHead: ({ pageData }) => {
     const head: HeadConfig[] = [];
@@ -27,7 +29,7 @@ export default defineConfig({
       {
         name: "description",
         content:
-          "Surmai is a personal/family travel organizer. It allow collaborative planning between multiple people, easy access to all the necessary artifacts and keeps the data private.",
+          "Surmai is a private, self-hosted travel organizer. Plan trips together, keep every booking and document at hand, even offline, on a server you control.",
       },
     ]);
     head.push(["meta", { name: "robots", content: "index, follow" }]);
@@ -45,95 +47,60 @@ export default defineConfig({
       provider: "local",
     },
     nav: [
-      { text: "Documentation", link: "/documentation" },
+      { text: "Documentation", link: "/documentation/" },
+      { text: "Demo", link: "https://demo.surmai.app" },
       { text: "Go Login", link: "https://go.surmai.app" },
     ],
     sidebar: [
       {
-        text: "General",
+        text: "Start here",
         items: [
-          { text: "About", link: "/documentation/about" },
-          { text: "Installation", link: "/documentation/installation" },
+          { text: "Documentation", link: "/documentation/" },
+          { text: "A look around", link: "/documentation/screenshots" },
+          { text: "Install Surmai", link: "/documentation/installation" },
+          { text: "Backups and upgrades", link: "/documentation/backups-and-upgrades" },
           { text: "Surmai Go", link: "/documentation/surmai-go" },
-          { text: "Screenshots", link: "/documentation/screenshots" },
+          { text: "About", link: "/documentation/about" },
         ],
       },
       {
-        text: "Configuration",
+        text: "Using Surmai",
         items: [
-          {
-            text: "Site Configuration",
-            link: "/documentation/configuration/site-configuration",
-          },
-          {
-            text: "Managing Users",
-            link: "/documentation/configuration/managing-users",
-          },
-          {
-            text: "SMTP Settings",
-            link: "/documentation/configuration/setting-up-email",
-          },
-          {
-            text: "Datasets",
-            link: "/documentation/configuration/loading-datasets",
-          },
-          {
-            text: "Integrations",
-            link: "/documentation/configuration/third-party-integrations",
-          },
-          {
-            text: "Import Bookings",
-            link: "/documentation/configuration/importing-booking-from-email",
-          },
-          {
-            text: "Pocketbase Administration",
-            link: "/documentation/configuration/using-pocketbase-admin-portal",
-          },
+          { text: "Finding your way around", link: "/documentation/usage/finding-your-way" },
+          { text: "Planning a trip", link: "/documentation/usage/managing-trips" },
+          { text: "Lists and notes", link: "/documentation/usage/lists-and-notes" },
+          { text: "Itinerary, PDF and calendar", link: "/documentation/usage/calendar-integration" },
+          { text: "Expenses", link: "/documentation/usage/expense-tracking" },
+          { text: "Sharing a trip", link: "/documentation/usage/collaborating-on-a-trip" },
+          { text: "Travelers and passports", link: "/documentation/usage/traveller-profiles" },
+          { text: "Offline access", link: "/documentation/usage/offline-access" },
+          { text: "Phones and tablets", link: "/documentation/usage/mobile-apps" },
+          { text: "Notifications", link: "/documentation/usage/notifications" },
+          { text: "Travel Board", link: "/documentation/usage/travel-board" },
+          { text: "Moving trips between servers", link: "/documentation/usage/import-export-trip" },
+          { text: "Your profile", link: "/documentation/usage/user-profile" },
         ],
       },
       {
-        text: "User Documentation",
+        text: "Running a server",
         items: [
-          {
-            text: "Managing Trips",
-            link: "/documentation/usage/managing-trips",
-          },
-          {
-            text: "Collaboration",
-            link: "/documentation/usage/collaborating-on-a-trip",
-          },
-          {
-            text: "Offline Access",
-            link: "/documentation/usage/offline-access",
-          },
-          {
-            text: "Calendar Integration",
-            link: "/documentation/usage/calendar-integration",
-          },
-          {
-            text: "Expense Tracking",
-            link: "/documentation/usage/expense-tracking",
-          },
-          {
-            text: "Import/Export",
-            link: "/documentation/usage/import-export-trip",
-          },
-          { text: "User Profile", link: "/documentation/usage/user-profile" },
-          { text: "Mobile Apps", link: "/documentation/usage/mobile-apps" },
+          { text: "Site settings", link: "/documentation/configuration/" },
+          { text: "Sign-in and sign-ups", link: "/documentation/configuration/site-configuration" },
+          { text: "Users and announcements", link: "/documentation/configuration/managing-users" },
+          { text: "Mail server", link: "/documentation/configuration/setting-up-email" },
+          { text: "Datasets", link: "/documentation/configuration/loading-datasets" },
+          { text: "Flights and maps", link: "/documentation/configuration/third-party-integrations" },
+          { text: "Notifications on devices", link: "/documentation/configuration/notifications" },
+          { text: "Email import", link: "/documentation/configuration/importing-booking-from-email" },
+          { text: "PocketBase dashboard", link: "/documentation/configuration/using-pocketbase-admin-portal" },
         ],
       },
       {
-        text: "MCP Server",
+        text: "MCP server",
         items: [
           { text: "About", link: "/documentation/mcp/" },
-          {
-            text: "Administration",
-            link: "/documentation/mcp/administration",
-          },
-          {
-            text: "Connecting an Assistant",
-            link: "/documentation/mcp/connecting-an-assistant",
-          },
+          { text: "Administration", link: "/documentation/mcp/administration" },
+          { text: "Connecting an assistant", link: "/documentation/mcp/connecting-an-assistant" },
         ],
       },
     ],

@@ -1,42 +1,63 @@
 ---
-title: Screenshots
-description: Screenshots of Surmai application
+title: A look around
+description: Surmai in pictures, on a computer and on a phone
 ---
 
-# Surmai Screenshots
+# A look around
 
-Below are screenshots of the Surmai application showcasing various features and interfaces.
+These pictures follow the light or dark mode of this page, as Surmai follows your device. Select one to enlarge it. The
+trips and people in them are made up.
 
-<ImageGroup
-:sources="[
-'/screenshots/dark-home.png',
-'/screenshots/light-oauth2.png'
-]"
-type="manual"
-caption=""
-width="400px"
-/>
+## Home
 
-<ImageGroup
-:sources="[
-'/screenshots/dark-profile.png',
-'/screenshots/light-attachments.png'
-]"
-type="manual"
-caption=""
-width="400px"
-/>
+What is next, what is still missing, and the year ahead. [More about the home page](/documentation/usage/finding-your-way)
 
+<Shot name="home" alt="The home page: the next trip with what is booked, a twelve month overview, and lists of trips" />
 
-## Mobile
-<ImageGroup
-:sources="[
-'/screenshots/mobile-organization.png',
-'/screenshots/mobile-preferences.png',
-'/screenshots/mobile-transportation.png'
-]"
-type="manual"
-caption=""
-width="275px"
-/>
+On the day of a flight, its gate and any delay come first.
 
+<Shot name="flight-day" alt="The home page on the day of a flight, which is delayed by 35 minutes and leaves from gate N12" />
+
+## A trip
+
+Every booking is one row, with buttons to add the next one. [More about planning a trip](/documentation/usage/managing-trips)
+
+<Shot name="trip" alt="A trip page with destinations, budget, travelers, collaborators, transportation and lodging" />
+
+## Itinerary
+
+The whole trip, day by day. [More about the itinerary](/documentation/usage/calendar-integration)
+
+<Shot name="itinerary" alt="The itinerary of a trip, with a list of days and what happens on each of them" />
+
+## Lists
+
+To-dos, packing and ideas, each for one person or for everyone. [More about lists](/documentation/usage/lists-and-notes)
+
+<Shot name="lists" alt="The to-do, packing and idea lists of a trip" />
+
+## Expenses
+
+Where the money went, in one currency. [More about expenses](/documentation/usage/expense-tracking)
+
+<Shot name="expenses" alt="The expenses of a trip, with the budget, a bar for each category and a table" />
+
+## Travelers and passports
+
+[More about travelers](/documentation/usage/traveller-profiles)
+
+<Shot name="travelers" alt="A traveler with two passports, one of which expires soon" />
+
+## Travel Board
+
+A look back at where you have been. [More about the Travel Board](/documentation/usage/travel-board)
+
+<Shot name="travel-board" alt="The Travel Board, with a map of flights, countries, days away and money spent" />
+
+## On a phone
+
+<div class="shot-row">
+  <Shot name="phone-home" alt="The home page on a phone" width="260px" />
+  <Shot name="phone-itinerary" alt="The itinerary on a phone" width="260px" />
+  <Shot name="phone-lists" alt="The to-do list on a phone" width="260px" />
+</div>

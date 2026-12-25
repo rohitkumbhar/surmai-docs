@@ -1,46 +1,45 @@
 ---
-title: Site Configuration
-description: Configure site-wide settings for your Surmai instance
+title: Sign-in and sign-ups
+description: Decide who can create an account and how people sign in
 ---
-# Site Configuration
 
-The site configuration section provides administrators with comprehensive system controls for managing access, authentication, and security settings of the Surmai instance. These configuration options are accessible through the administrative interface and allow for customization of the platform according to organizational requirements.
+# Sign-in and sign-ups
 
+These settings are under **Site Settings → Sign-in & email**.
 
-## User Registration Management
-Control user access to the Surmai instance by enabling or disabling new user registration functionality.
+<Shot name="settings-sign-in" alt="The Sign-in and email settings, with sign-ups on and a warning because email addresses are not verified" />
 
-**Configuration Details:**
-- **Enable Registration**: Allows new users to create accounts on the Surmai platform
-- **Disable Registration**: Restricts account creation to administrator-managed processes only
-- **Use Cases**: 
-  - Disable for private instances or when user provisioning is managed through alternative processes
-  - Implement temporary access restrictions during maintenance or security reviews
+## Who can create an account
 
-## OAuth2 Authentication Configuration
-Implement secure single sign-on (SSO) integration with external identity providers to streamline authentication processes and enhance security.
+- **New User Signups** lets anyone who can open your site create an account. Turn it off for a family server, and
+  [invite people](/documentation/configuration/managing-users) instead.
+- **Require Verified Email** lets people in only after they have opened a link sent to their address. It needs a
+  [mail server](/documentation/configuration/setting-up-email).
 
-**Supported Identity Providers:**
-- Google Identity Platform
-- Apple ID Authentication Services
-- Microsoft Identity Platform (Azure AD)
-- Custom OpenID Connect (OIDC) providers that conform to OAuth2 specifications e.g Authentik, Keycloak
+> [!WARNING]
+> With sign-ups on and verification off, someone can sign up with another person's email address. If that address
+> belongs to a [traveler profile](/documentation/usage/traveller-profiles), they get that person's trips, passports and
+> files. Turn on **Require Verified Email**, or turn sign-ups off.
 
+Turning **Require Verified Email** on or off signs everyone out. People who already have an account verify their address
+the next time they sign in, so send a test email first.
 
-**Technical Implementation Details:**
-- **OAuth2 Callback URL**: `https://<surmai.server.domain>/api/oauth2-redirect`
-  - This URL must be registered with your identity provider as an authorized redirect URI
-  - Replace `<surmai.server.domain>` with your actual deployment domain
-- **Default Configuration**: The standard configuration interface supports one OAuth2 provider
-- **Multiple Provider Support**: For environments requiring multiple identity providers, extended configuration is available through the [Pocketbase Admin Interface](./using-pocketbase-admin-portal.md)
+## Password or single sign-on
 
-**Configuration Process:**
-1. Obtain client credentials (Client ID and Client Secret) from your identity provider
-2. Configure the appropriate OAuth2 endpoints in the Surmai administration interface
-3. Specify the required scopes for user authentication and profile information
-4. Test the authentication flow to verify proper integration
+- **Enable Password Login** lets people sign in with an email address and a password.
+- **Enable OAuth2 Login** lets them sign in through Google, Apple, Microsoft, or any OpenID Connect provider, such as
+  Authentik or Keycloak.
 
-**Security Considerations:**
-- Regularly audit OAuth2 configurations to ensure compliance with security policies
-- Implement appropriate scope limitations to minimize unnecessary data access
-- Consider enabling additional security features such as Proof Key for Code Exchange (PKCE) when supported
+### Set up a provider
+
+1. Turn on **Enable OAuth2 Login**. The page shows your **Callback URL**, which looks like
+   `https://surmai.example.com/api/oauth2-redirect`.
+2. Register Surmai with your provider, using that callback URL. You get a client id and a client secret.
+3. Enter both in Surmai. For an OpenID Connect provider, also enter its **Auth URL**, **Token URL** and **User Info
+   URL**.
+4. Save, then try it in a private window before you turn password login off.
+
+If you rely on the provider alone, it has to verify email addresses, for the same reason as above.
+
+The page sets up one provider. You can add more in the
+[PocketBase dashboard](/documentation/configuration/using-pocketbase-admin-portal).
