@@ -61,5 +61,6 @@ Only people who can see the trip can open its documents.
 **Edit Trip** changes the name, dates, destinations, travelers and budget. **⋯** next to it has:
 
 - **Cover Image:** the picture shown with the trip
+- **Photo album:** shows the [photos of the trip](/documentation/usage/trip-photos), if your server has that turned on
 - **Save for offline:** keeps a past trip on this device; see [Offline access](/documentation/usage/offline-access)
 - **Delete:** removes the trip with everything in it, for everyone it is shared with

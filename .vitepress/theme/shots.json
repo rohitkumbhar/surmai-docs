@@ -19,11 +19,11 @@
     1920,
     1290
   ],
-  "flight-day-trip": [
+  "flight-day": [
     1920,
     960
   ],
-  "flight-day": [
+  "flight-day-trip": [
     1920,
     960
   ],
@@ -36,6 +36,10 @@
     642
   ],
   "itinerary": [
+    1920,
+    1500
+  ],
+  "itinerary-photos": [
     1920,
     1500
   ],
@@ -71,6 +75,10 @@
     780,
     1600
   ],
+  "photo-album": [
+    930,
+    465
+  ],
   "preferences": [
     1920,
     1290
@@ -96,6 +104,10 @@
     1080
   ],
   "settings-mcp": [
+    1920,
+    1080
+  ],
+  "settings-photos": [
     1920,
     1080
   ],
