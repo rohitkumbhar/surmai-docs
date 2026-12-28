@@ -68,6 +68,7 @@ export default defineConfig({
         items: [
           { text: "Finding your way around", link: "/documentation/usage/finding-your-way" },
           { text: "Planning a trip", link: "/documentation/usage/managing-trips" },
+          { text: "Trip map", link: "/documentation/usage/trip-map" },
           { text: "Lists and notes", link: "/documentation/usage/lists-and-notes" },
           { text: "Itinerary, PDF and calendar", link: "/documentation/usage/calendar-integration" },
           { text: "Trip photos", link: "/documentation/usage/trip-photos" },
@@ -90,7 +91,9 @@ export default defineConfig({
           { text: "Users and announcements", link: "/documentation/configuration/managing-users" },
           { text: "Mail server", link: "/documentation/configuration/setting-up-email" },
           { text: "Datasets", link: "/documentation/configuration/loading-datasets" },
-          { text: "Flights and maps", link: "/documentation/configuration/third-party-integrations" },
+          { text: "Flights", link: "/documentation/configuration/third-party-integrations" },
+          { text: "Maps and explorer", link: "/documentation/configuration/maps-and-explorer" },
+          { text: "Your own Gazetteer", link: "/documentation/configuration/gazetteer" },
           { text: "Photos from Immich", link: "/documentation/configuration/photos" },
           { text: "Notifications on devices", link: "/documentation/configuration/notifications" },
           { text: "Email import", link: "/documentation/configuration/importing-booking-from-email" },

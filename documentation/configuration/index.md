@@ -25,7 +25,7 @@ Sign in as the administrator and select the gear in the sidebar. Only administra
 | Notifications | [Notifications on phones and computers](/documentation/configuration/notifications) |
 | **Integrations** | |
 | Flights | [Flight routes, status and alerts](/documentation/configuration/third-party-integrations#flights) |
-| Maps | [Where map images come from](/documentation/configuration/third-party-integrations#maps) |
+| Maps & explorer | [Where map images come from, and things to do near a destination](/documentation/configuration/maps-and-explorer) |
 | Photos | [Albums from your Immich server on trips](/documentation/configuration/photos) |
 | **Assistant** | |
 | AI provider | [The language model that reads booking emails](/documentation/configuration/importing-booking-from-email#_1-set-up-the-ai-provider) |
@@ -43,6 +43,7 @@ Surmai has no tracking. These are the outside services it uses:
 |---|---|---|
 | [ExchangeRate-API](https://www.exchangerate-api.com) | Nothing about your trips | Once a day |
 | Map images, from OpenStreetMap unless you change it | The area someone looks at, and their IP address | When someone opens a map |
+| Gazetteer, `gazetteer.surmai.app` or [your own](/documentation/configuration/gazetteer) | Which parts of the world trips go to, in squares of about 55 km | Only if you turn it on |
 | Flight provider | The flight number, and with FlightAware the date | Only if you turn it on |
 | The Immich servers you list | The link of an album, and which of its photos someone looks at | Only if you turn it on, and someone adds an album |
 | AI provider | The booking emails people send | Only if you turn it on |

@@ -21,6 +21,7 @@ Surmai keeps everything about a trip in one place: flights, places to stay, plan
 | I want to | Read |
 |---|---|
 | Add flights, hotels and activities | [Planning a trip](/documentation/usage/managing-trips) |
+| See the trip on a map and find things to do | [Trip map](/documentation/usage/trip-map) |
 | Keep to-do and packing lists | [Lists and notes](/documentation/usage/lists-and-notes) |
 | See, print or export the plan day by day | [Itinerary, PDF and calendar](/documentation/usage/calendar-integration) |
 | Track what a trip costs | [Expenses](/documentation/usage/expense-tracking) |
@@ -36,6 +37,8 @@ Surmai keeps everything about a trip in one place: flights, places to stay, plan
 |---|---|
 | Know what each setting is for | [Site settings](/documentation/configuration/) |
 | Decide who can sign in | [Sign-in and sign-ups](/documentation/configuration/site-configuration) |
+| Show things to do near each destination | [Maps and explorer](/documentation/configuration/maps-and-explorer) |
+| Keep where trips go to myself | [Your own Gazetteer](/documentation/configuration/gazetteer) |
 | Add bookings by forwarding an email | [Email import](/documentation/configuration/importing-booking-from-email) |
 | Connect Claude or another AI assistant | [MCP server](/documentation/mcp/) |
 | Back up, or update to a new version | [Backups and upgrades](/documentation/backups-and-upgrades) |

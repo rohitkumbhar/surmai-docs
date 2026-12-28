@@ -41,7 +41,7 @@ Press `Ctrl` + `K` (`Cmd` + `K` on a Mac), or select the search field at the top
 | `Ctrl` + `K` or `/` | Jump to a trip or page |
 | `N` | New trip |
 | `?` | Show the shortcuts |
-| `1` to `5` | On a trip: switch tabs |
+| `1` to `6` | On a trip: switch tabs |
 | `E` | On a trip: edit it |
 | `J` and `K` | In the itinerary: next and previous day |
 | `Ctrl` + `Enter` | In a form: save |

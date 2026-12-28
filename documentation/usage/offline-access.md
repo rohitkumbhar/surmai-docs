@@ -42,7 +42,8 @@ portal, a VPN that is off or a server that is down all count as offline. While o
 - Each trip says it is showing the copy saved at a given time.
 - Anything that needs the server is turned off: creating a trip or editing its name and dates, sharing it, uploading
   documents, editing traveler profiles, looking up flight details, and the settings pages.
-- [Trip photos](/documentation/usage/trip-photos) don't show.
+- [Trip photos](/documentation/usage/trip-photos) don't show, and neither do map images and
+  [things to do](/documentation/usage/trip-map).
 - Airport, airline and place search offers only the values already used in your saved trips.
 
 If a page or trip is not saved on the device, Surmai says so instead of showing an empty page.

@@ -1,11 +1,11 @@
 ---
-title: Flights and maps
-description: Look up flight routes, status and gates, and choose where map images come from
+title: Flights
+description: Look up flight routes, status and gates, and tell people about changes
 ---
 
-# Flights and maps
+# Flights
 
-## Flights
+## Choose a provider
 
 With a flight provider, people can type a flight number and have the airports and airline filled in. It is off by
 default. Open **Site Settings → Flights** and choose one:
@@ -45,13 +45,4 @@ FlightAware gets the flight number and the date, not who is on the flight.
 
 ## Maps
 
-The [Travel Board](/documentation/usage/travel-board) loads its map images from a tile server, which is OpenStreetMap
-unless you change it. Whoever runs that server can see roughly where your users are looking.
-
-To use another one, open **Site Settings → Maps** and enter:
-
-- **Tile URL template,** such as `https://tile.openstreetmap.org/{z}/{x}/{y}.png`
-- **Attribution,** the credit that the provider asks you to show
-
-Until you save this page once, Surmai reminds you that you have not chosen. Choose **Use OpenStreetMap** and save to
-keep it.
+Map images and things to do have [a page of their own](/documentation/configuration/maps-and-explorer).

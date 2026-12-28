@@ -17,6 +17,9 @@ There are two ways, and they cover different things:
 | PocketBase backups | Yes | Yes | On demand, or on a schedule you set |
 | Litestream | Yes | **No** | Every change, within about a second |
 
+The places for [things to do](/documentation/configuration/maps-and-explorer#where-the-places-are-kept) are in neither,
+because Surmai can fetch them again.
+
 ### PocketBase backups
 
 Open the [PocketBase dashboard](/documentation/configuration/using-pocketbase-admin-portal) and go to **Settings →

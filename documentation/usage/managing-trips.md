@@ -28,6 +28,8 @@ Select a button, such as **Flight**, and fill in the form:
 
 - **Flight Number** can fill in the airports and the airline, if your server
   [looks up flights](/documentation/configuration/third-party-integrations).
+- **Name** and **Address** of a lodging can [find a hotel by its name](/documentation/usage/trip-map#look-up-a-hotel-or-an-address-by-name),
+  if your server has the explorer turned on.
 - **Cost** is also added to the trip's [expenses](/documentation/usage/expense-tracking).
 - **Travelers** says who a booking is for. Leave it empty when it is for everyone.
 - **Attachments** keeps the ticket or confirmation with the booking.
