@@ -24,6 +24,7 @@ Surmai keeps everything about a trip in one place: flights, places to stay, plan
 | See the trip on a map and find things to do | [Trip map](/documentation/usage/trip-map) |
 | Keep to-do and packing lists | [Lists and notes](/documentation/usage/lists-and-notes) |
 | See, print or export the plan day by day | [Itinerary, PDF and calendar](/documentation/usage/calendar-integration) |
+| Remember what each day was like | [Trip journal](/documentation/usage/trip-journal) and [photos](/documentation/usage/trip-photos) |
 | Track what a trip costs | [Expenses](/documentation/usage/expense-tracking) |
 | Plan with other people | [Sharing a trip](/documentation/usage/collaborating-on-a-trip) |
 | Keep passports and loyalty numbers | [Travelers and passports](/documentation/usage/traveller-profiles) |

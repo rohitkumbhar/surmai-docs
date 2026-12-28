@@ -27,6 +27,7 @@ description: Guides to planning, sharing and taking your trips with Surmai
 
 **Afterwards**
 
+- [Trip journal](/documentation/usage/trip-journal)
 - [Trip photos](/documentation/usage/trip-photos)
 - [Travel Board](/documentation/usage/travel-board)
 - [Moving trips between servers](/documentation/usage/import-export-trip)

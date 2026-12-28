@@ -14,7 +14,8 @@ trip it opens at today.
 
 Select a day on the left to go to it, or press `J` and `K` for the next and previous one.
 
-After the trip, each day can also show [the photos you took](/documentation/usage/trip-photos).
+Each day can also have [notes about how it was](/documentation/usage/trip-journal) and
+[the photos you took](/documentation/usage/trip-photos).
 
 ## Print it
 

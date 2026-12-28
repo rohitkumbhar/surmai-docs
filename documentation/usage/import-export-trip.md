@@ -10,8 +10,8 @@ You can save a trip as a file and import it somewhere else, for example when you
 
 ## Export
 
-Open the trip and choose **Export → Export Trip**. You get a zip file with its bookings, expenses, lists, notes and
-documents, and the profiles of its travelers that you can see.
+Open the trip and choose **Export → Export Trip**. You get a zip file with its bookings, expenses, lists, notes,
+[journal](/documentation/usage/trip-journal) and documents, and the profiles of its travelers that you can see.
 
 [Photos from Immich](/documentation/usage/trip-photos) and the link to their album are not in the file. Add the album
 again on the other server.

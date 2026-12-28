@@ -71,6 +71,7 @@ export default defineConfig({
           { text: "Trip map", link: "/documentation/usage/trip-map" },
           { text: "Lists and notes", link: "/documentation/usage/lists-and-notes" },
           { text: "Itinerary, PDF and calendar", link: "/documentation/usage/calendar-integration" },
+          { text: "Trip journal", link: "/documentation/usage/trip-journal" },
           { text: "Trip photos", link: "/documentation/usage/trip-photos" },
           { text: "Expenses", link: "/documentation/usage/expense-tracking" },
           { text: "Sharing a trip", link: "/documentation/usage/collaborating-on-a-trip" },

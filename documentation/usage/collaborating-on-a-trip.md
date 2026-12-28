@@ -7,11 +7,11 @@ description: Invite people to plan a trip with you, and see who has access
 
 ## Who can do what
 
-| | See the trip | Tick their own list entries | Change anything |
-|---|---|---|---|
-| **Owner** | Yes | Yes | Yes |
-| **Collaborator** | Yes | Yes | Yes |
-| **Traveler with an account** | Yes | Yes | No |
+| | See the trip | Tick their own list entries | Write in the [journal](/documentation/usage/trip-journal) | Change anything |
+|---|---|---|---|---|
+| **Owner** | Yes | Yes | Yes | Yes |
+| **Collaborator** | Yes | Yes | Yes | Yes |
+| **Traveler with an account** | Yes | Yes | Yes | No |
 
 A **collaborator** can do what you can: edit and delete bookings, invite others, and delete the trip. Invite people you
 trust with that.

@@ -56,6 +56,7 @@ On trips you can edit, you can add, change and delete:
 - expenses
 - to-dos, things to pack and ideas
 - trip notes
+- your notes in the [trip journal](/documentation/usage/trip-journal), also on trips you can only view
 
 Each change is kept on the device and marked **Not synced** until your server has it. If you change the same entry
 several times, Surmai sends only the result.

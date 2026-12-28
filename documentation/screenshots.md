@@ -30,6 +30,12 @@ The whole trip, day by day. [More about the itinerary](/documentation/usage/cale
 
 <Shot name="itinerary" alt="The itinerary of a trip, with a list of days and what happens on each of them" />
 
+## Journal
+
+A few words about each day, by everyone on the trip. [More about the journal](/documentation/usage/trip-journal)
+
+<Shot name="journal" alt="Notes by two people below the plans of each day" />
+
 ## Trip map
 
 Where you are going, and what there is to do. [More about the trip map](/documentation/usage/trip-map)
