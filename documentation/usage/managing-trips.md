@@ -28,6 +28,8 @@ Select a button, such as **Flight**, and fill in the form:
 
 - **Flight Number** can fill in the airports and the airline, if your server
   [looks up flights](/documentation/configuration/third-party-integrations).
+- **Name** and **Address** of a lodging can [find a hotel by its name](/documentation/usage/trip-map#look-up-a-hotel-or-an-address-by-name),
+  if your server has the explorer turned on.
 - **Cost** is also added to the trip's [expenses](/documentation/usage/expense-tracking).
 - **Travelers** says who a booking is for. Leave it empty when it is for everyone.
 - **Attachments** keeps the ticket or confirmation with the booking.
@@ -61,5 +63,6 @@ Only people who can see the trip can open its documents.
 **Edit Trip** changes the name, dates, destinations, travelers and budget. **⋯** next to it has:
 
 - **Cover Image:** the picture shown with the trip
+- **Photo album:** shows the [photos of the trip](/documentation/usage/trip-photos), if your server has that turned on
 - **Save for offline:** keeps a past trip on this device; see [Offline access](/documentation/usage/offline-access)
 - **Delete:** removes the trip with everything in it, for everyone it is shared with

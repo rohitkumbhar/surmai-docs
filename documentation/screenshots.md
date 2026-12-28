@@ -30,6 +30,20 @@ The whole trip, day by day. [More about the itinerary](/documentation/usage/cale
 
 <Shot name="itinerary" alt="The itinerary of a trip, with a list of days and what happens on each of them" />
 
+## Journal
+
+A few words about each day, by everyone on the trip. [More about the journal](/documentation/usage/trip-journal)
+
+<Shot name="journal" alt="Notes by two people below the plans of each day" />
+
+## Trip map
+
+Where you are going, and what there is to do. [More about the trip map](/documentation/usage/trip-map)
+
+<Shot name="trip-map" alt="A trip through Portugal on the map, with its route and three numbered destinations" />
+
+<Shot name="map-explore" alt="Things to do in Lisbon, in a list and on the map" />
+
 ## Lists
 
 To-dos, packing and ideas, each for one person or for everyone. [More about lists](/documentation/usage/lists-and-notes)
@@ -59,5 +73,6 @@ A look back at where you have been. [More about the Travel Board](/documentation
 <div class="shot-row">
   <Shot name="phone-home" alt="The home page on a phone" width="260px" />
   <Shot name="phone-itinerary" alt="The itinerary on a phone" width="260px" />
+  <Shot name="phone-map" alt="The trip map on a phone, with things to do in Porto" width="260px" />
   <Shot name="phone-lists" alt="The to-do list on a phone" width="260px" />
 </div>

@@ -9,6 +9,7 @@ description: Guides to planning, sharing and taking your trips with Surmai
 
 - [Finding your way around](/documentation/usage/finding-your-way)
 - [Planning a trip](/documentation/usage/managing-trips)
+- [Trip map](/documentation/usage/trip-map)
 - [Lists and notes](/documentation/usage/lists-and-notes)
 - [Itinerary, PDF and calendar](/documentation/usage/calendar-integration)
 - [Expenses](/documentation/usage/expense-tracking)
@@ -26,6 +27,8 @@ description: Guides to planning, sharing and taking your trips with Surmai
 
 **Afterwards**
 
+- [Trip journal](/documentation/usage/trip-journal)
+- [Trip photos](/documentation/usage/trip-photos)
 - [Travel Board](/documentation/usage/travel-board)
 - [Moving trips between servers](/documentation/usage/import-export-trip)
 

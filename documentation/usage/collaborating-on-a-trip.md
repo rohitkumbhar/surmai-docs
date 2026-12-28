@@ -7,17 +7,19 @@ description: Invite people to plan a trip with you, and see who has access
 
 ## Who can do what
 
-| | See the trip | Tick their own list entries | Change anything |
-|---|---|---|---|
-| **Owner** | Yes | Yes | Yes |
-| **Collaborator** | Yes | Yes | Yes |
-| **Traveler with an account** | Yes | Yes | No |
+| | See the trip | Tick their own list entries | Write in the [journal](/documentation/usage/trip-journal) | Change anything |
+|---|---|---|---|---|
+| **Owner** | Yes | Yes | Yes | Yes |
+| **Collaborator** | Yes | Yes | Yes | Yes |
+| **Traveler with an account** | Yes | Yes | Yes | No |
 
 A **collaborator** can do what you can: edit and delete bookings, invite others, and delete the trip. Invite people you
 trust with that.
 
 A **traveler** is someone who goes on the trip. If they have an account with the email address of their
 [traveler profile](/documentation/usage/traveller-profiles), they can see the trip, with its documents and costs.
+
+If the trip has a [photo album](/documentation/usage/trip-photos), all of them see its photos too.
 
 ## Invite someone
 
@@ -37,7 +39,8 @@ An invitation is valid for one week.
 **Collaborators**, under **Basic Information**, lists everyone who can edit the trip and the invitations that are still
 open. Select the ✕ next to a name to remove a person, or to cancel an invitation.
 
-Someone you remove no longer sees the trip. What they downloaded or printed before stays with them.
+Someone you remove no longer sees the trip, and the photo albums they added leave it. What they downloaded or printed
+before stays with them.
 
 ## When two people change the same thing
 

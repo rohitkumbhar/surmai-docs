@@ -31,7 +31,8 @@ delete that activity later, it becomes an idea again.
 
 ## Trip notes
 
-Free-form text for everything else, with headings, lists, tables and links. Choose **Edit notes** to change it.
+Free-form text for everything else, with headings, lists, tables and links. Choose **Edit notes** to change it. To write
+about the days of a trip, use the [trip journal](/documentation/usage/trip-journal).
 
 ## Who can change them
 

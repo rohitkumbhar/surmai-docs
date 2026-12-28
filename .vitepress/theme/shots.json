@@ -19,11 +19,15 @@
     1920,
     1290
   ],
-  "flight-day-trip": [
+  "find-hotel": [
+    1170,
+    1019
+  ],
+  "flight-day": [
     1920,
     960
   ],
-  "flight-day": [
+  "flight-day-trip": [
     1920,
     960
   ],
@@ -39,6 +43,14 @@
     1920,
     1500
   ],
+  "itinerary-photos": [
+    1920,
+    1500
+  ],
+  "journal": [
+    1920,
+    1761
+  ],
   "jump": [
     1920,
     930
@@ -46,6 +58,10 @@
   "lists": [
     1920,
     1620
+  ],
+  "map-explore": [
+    1920,
+    1290
   ],
   "notifications": [
     1920,
@@ -67,9 +83,17 @@
     780,
     1600
   ],
+  "phone-map": [
+    780,
+    1600
+  ],
   "phone-trip": [
     780,
     1600
+  ],
+  "photo-album": [
+    930,
+    465
   ],
   "preferences": [
     1920,
@@ -91,11 +115,19 @@
     1920,
     1290
   ],
+  "settings-explorer": [
+    1920,
+    1650
+  ],
   "settings-flights": [
     1920,
     1080
   ],
   "settings-mcp": [
+    1920,
+    1080
+  ],
+  "settings-photos": [
     1920,
     1080
   ],
@@ -126,5 +158,9 @@
   "trip": [
     1920,
     1695
+  ],
+  "trip-map": [
+    1920,
+    1290
   ]
 }
