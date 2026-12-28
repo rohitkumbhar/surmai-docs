@@ -32,7 +32,7 @@ profiles that share a name or passport number as a **Possible duplicate**.
 1. Select the profiles and choose **Merge…**
 2. Choose which one to keep. Its name and email address stay, and what it is missing comes from the others.
 3. Check **What changes**. It names everyone who will gain or lose sight of a profile or a trip.
-4. Merge them. Trips, bookings and shares of expenses move to the profile you keep. This can't be undone.
+4. Merge them. Trips, bookings, and what they paid or owe in expenses move to the profile you keep. This can't be undone.
 
 ### Delete a traveler
 
