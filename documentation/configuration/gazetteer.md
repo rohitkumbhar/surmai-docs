@@ -16,19 +16,34 @@ world. A gazetteer is an index of places.
 
 ## Why it exists
 
-Surmai used to ask a public [Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API) server every time someone
-explored a city. That had three problems:
+The places come from [OpenStreetMap](https://www.openstreetmap.org/about), a map of the whole world made by volunteers and
+free for everyone. Surmai's first explorer asked for them through
+[Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API), which can answer almost any question about that map. Without
+these two, there would be no things to do in Surmai.
 
-- **It was unreliable.** Those servers are often busy, and people then got an error.
-- **It was not welcome.** The best known server asks apps like Surmai not to use it.
-- **It was slow.** Each search had to wait for someone else's database.
+The public Overpass servers are shared by tens of thousands of people a day, many of whom improve the map with them. Overpass
+[asks apps](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html#magnitudes) that would rely on them to run
+[a server of their own](https://dev.overpass-api.de/overpass-doc/en/more_info/setup.html). That is a fair request, and
+Gazetteer is how Surmai follows it.
 
-Gazetteer does the hard part once a week instead. It reads the map, keeps what travelers look for, and writes one small
-file for each square of about 55 km. Your Surmai fetches the few squares around your trips and searches them itself.
+It reads the map once a week, keeps what travelers look for, and writes one small file for each square of about 55 km. Your
+Surmai fetches the few squares around your trips and searches them itself.
 
 ```
 OpenStreetMap  ── weekly ──▶  Gazetteer  ── a few squares ──▶  Surmai
 ```
+
+### What Surmai gains from it
+
+- **The public servers stay free for others.** However much people explore, no search goes to Overpass.
+- **It is quick.** Surmai searches its own copy, fast enough to suggest hotels while you type.
+- **It keeps working.** The places are already on your server, also when Gazetteer or the internet connection is down.
+- **It is more private.** What people look for stays on your server. Only the squares are fetched.
+- **It is lighter to run.** The whole world takes about 220 GB of disk, and one country far less. An Overpass server for the
+  whole world is recommended to have 500 GB to 1 TB, because it can do far more.
+
+That last part is the trade-off. Overpass answers any question, with data that is minutes old. Gazetteer only knows the
+kinds of places Surmai shows, and is up to a week behind. For planning a trip, that is enough.
 
 ## Why run your own
 
@@ -153,5 +168,19 @@ Surmai notices within a day, or at once when you choose **Refresh places**.
 How it works inside, the format of the files, and serving them through a CDN are in
 [its readme](https://github.com/rohitkumbhar/surmai/blob/main/gazetteer/README.md).
 
-The places are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the
-[Open Database License](https://opendatacommons.org/licenses/odbl/).
+## Thanks to
+
+Gazetteer is a small layer on top of other people's work:
+
+- **[OpenStreetMap](https://www.openstreetmap.org/)** and everyone who maps for it. The places are
+  © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the
+  [Open Database License](https://opendatacommons.org/licenses/odbl/).
+- **[Overpass](https://dev.overpass-api.de/overpass-doc/en/)**, by Roland Olbricht and contributors. FOSSGIS runs its main
+  public servers. Surmai can still use [an Overpass server](/documentation/configuration/maps-and-explorer#overpass).
+- **[Osmium](https://osmcode.org/osmium-tool/)** and **[pyosmium](https://osmcode.org/pyosmium/)**, which read the map and
+  keep it up to date.
+- **[Geofabrik](https://download.geofabrik.de/)**, which offers the map in countries and regions, for free.
+
+Is a museum missing, or are its opening hours wrong? You can
+[correct the map](https://www.openstreetmap.org/fixthemap), and everyone who uses it benefits, Surmai included. You can also
+[donate to OpenStreetMap](https://supporting.openstreetmap.org/).

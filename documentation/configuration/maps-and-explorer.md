@@ -67,9 +67,11 @@ is quick, and goes on working while Gazetteer is down.
 
 ### Overpass {#overpass}
 
-Surmai can also get places from an [Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API) server. Servers that
-already did keep doing so. The public ones are often busy, so places can take hours to arrive, and `overpass-api.de` asks
-apps like Surmai not to use it. We recommend Gazetteer.
+Surmai can also get places from an [Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API) server, and servers that
+already did keep doing so. This is meant for an Overpass server of your own. The public ones are shared by many people, and
+Overpass [asks apps](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html#magnitudes) not to rely on them. Places
+can take hours to arrive from there. If you don't run one, use Gazetteer: here is
+[why](/documentation/configuration/gazetteer#why-it-exists).
 
 ## If something does not work
 
