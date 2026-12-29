@@ -143,9 +143,21 @@
     1920,
     1080
   ],
+  "settle-up": [
+    1500,
+    579
+  ],
+  "settle-up-payers": [
+    1458,
+    353
+  ],
+  "settle-up-report": [
+    935,
+    1210
+  ],
   "split-expense": [
     930,
-    1086
+    1140
   ],
   "travel-board": [
     1920,

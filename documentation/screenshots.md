@@ -56,6 +56,10 @@ Where the money went, in one currency. [More about expenses](/documentation/usag
 
 <Shot name="expenses" alt="The expenses of a trip, with the budget, a bar for each category and a table" />
 
+Who owes whom at the end. [More about settling up](/documentation/usage/expense-tracking#settle-up)
+
+<Shot name="settle-up" alt="Settle up, with a share for each traveler and two payments that make it even" />
+
 ## Travelers and passports
 
 [More about travelers](/documentation/usage/traveller-profiles)

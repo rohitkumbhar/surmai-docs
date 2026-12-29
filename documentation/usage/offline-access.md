@@ -68,6 +68,9 @@ changes are waiting to be sent, the totals you see are the server's last totals 
 says how many expense changes are not included. The totals update once the changes are synced. Each changed or new
 expense shows its own amount in the meantime.
 
+[Settling up](/documentation/usage/expense-tracking#settle-up) works offline too, and payers you save there are sent later
+like other changes.
+
 ## Syncing your changes
 
 When your server can be reached again, Surmai sends the waiting changes, in the order you made them, and the header
