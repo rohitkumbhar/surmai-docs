@@ -1,6 +1,6 @@
 ---
 title: Flights
-description: Look up flight routes, status and gates, and tell people about changes
+description: Look up flight routes, status and gates, tell people about changes, and connect AirTrail
 ---
 
 # Flights
@@ -42,6 +42,28 @@ a month** is the limit, and starts at 900, which is about 20 flights. When it is
 month. Surmai only counts its own lookups, so set a budget at FlightAware as well.
 
 FlightAware gets the flight number and the date, not who is on the flight.
+
+## AirTrail
+
+People can fill in flights from their own [AirTrail](https://github.com/johanohly/AirTrail) log, and add the ones they
+took. It is off by default, and works without a flight provider. What people see is in
+[AirTrail](/documentation/usage/airtrail).
+
+You need AirTrail **3.13 or newer**. From **3.16**, links open the flight itself instead of the map.
+
+1. In the same section, enter the **Address of AirTrail**: where people open it, such as `https://flights.example.com`.
+2. If Surmai has to use another address to reach it, enter that under **Address for Surmai**, such as
+   `http://airtrail:3000` when both are in the same Docker network.
+3. Choose **Check the connection**. It shows the version of AirTrail.
+4. Save. People see the change the next time they open Surmai.
+
+<Shot name="settings-airtrail" alt="The AirTrail settings, with an address for people, one for Surmai, and a successful connection check" />
+
+Each person then connects their own account. Their API keys are in Surmai's database and its backups, **not encrypted**.
+If those get out, the keys have to be deleted in AirTrail.
+
+Clear the address to turn it off. The keys stay in the database, so ask people to **Disconnect** first if you don't plan
+to turn it on again.
 
 ## Maps
 

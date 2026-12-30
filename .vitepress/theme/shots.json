@@ -7,6 +7,14 @@
     1170,
     1080
   ],
+  "airtrail-flight": [
+    1920,
+    998
+  ],
+  "airtrail-form": [
+    1170,
+    1080
+  ],
   "attachments": [
     1920,
     1200
@@ -14,6 +22,14 @@
   "conflict": [
     930,
     521
+  ],
+  "cruise-form": [
+    1170,
+    1080
+  ],
+  "cruise-map": [
+    1920,
+    1290
   ],
   "expenses": [
     1920,
@@ -107,9 +123,13 @@
     1920,
     1020
   ],
+  "settings-airtrail": [
+    1401,
+    521
+  ],
   "settings-datasets": [
     1920,
-    930
+    1170
   ],
   "settings-email-import": [
     1920,
@@ -121,11 +141,15 @@
   ],
   "settings-flights": [
     1920,
-    1080
+    1170
   ],
   "settings-mcp": [
     1920,
     1080
+  ],
+  "settings-oidc": [
+    1920,
+    1170
   ],
   "settings-photos": [
     1920,
@@ -133,7 +157,7 @@
   ],
   "settings-sign-in": [
     1920,
-    1290
+    1170
   ],
   "settings-travelers": [
     1920,

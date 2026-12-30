@@ -44,6 +44,10 @@ Where you are going, and what there is to do. [More about the trip map](/documen
 
 <Shot name="map-explore" alt="Things to do in Lisbon, in a list and on the map" />
 
+A cruise shows its route and its times in every port. [More about cruises](/documentation/usage/managing-trips#cruises)
+
+<Shot name="cruise-map" alt="A cruise from Miami on the map, with its route through Nassau, George Town and Cozumel and the times in each port" />
+
 ## Lists
 
 To-dos, packing and ideas, each for one person or for everyone. [More about lists](/documentation/usage/lists-and-notes)
