@@ -62,8 +62,8 @@ More about [datasets](/documentation/configuration/loading-datasets).
 
 ## 3. Decide who can sign in
 
-Anyone who can reach your server can create an account until you change that. In **Site Settings → Sign-in & email**,
-either turn **New User Signups** off and invite people yourself, or turn on **Require Verified Email**. See
+Anyone who can reach your server can create an account until you change that. In **Site Settings → Sign-in**,
+choose **Invitation only** and invite people yourself, or turn on **Require Verified Email**. See
 [Sign-in and sign-ups](/documentation/configuration/site-configuration).
 
 ## 4. Put it behind HTTPS {#serving-surmai-over-https}

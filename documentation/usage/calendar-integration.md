@@ -14,6 +14,9 @@ trip it opens at today.
 
 Select a day on the left to go to it, or press `J` and `K` for the next and previous one.
 
+On a [cruise](/documentation/usage/managing-trips#cruises), each day says which port you are in and when to be back on
+board, or that you are at sea.
+
 Each day can also have [notes about how it was](/documentation/usage/trip-journal) and
 [the photos you took](/documentation/usage/trip-photos).
 

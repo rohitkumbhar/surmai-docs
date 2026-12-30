@@ -1,6 +1,6 @@
 ---
 title: Your profile
-description: Your preferences, password, travel info, notifications and AI assistants
+description: Your preferences, password, travel info, notifications, AirTrail and AI assistants
 ---
 
 # Your profile
@@ -40,6 +40,11 @@ Your own [traveler profile](/documentation/usage/traveller-profiles): passports,
 ## Notifications
 
 What you were told, and whether this device gets [notifications](/documentation/usage/notifications).
+
+## AirTrail
+
+Your [AirTrail](/documentation/usage/airtrail) account, to fill in flights and add the ones you took. It is only there if
+your server has it turned on.
 
 ## AI Assistants
 

@@ -34,7 +34,7 @@ If you see Surmai instead, the installed app got in the way. Use a private windo
 
 ## More than one sign-in provider
 
-Surmai's own page sets up one OAuth2 provider. For more, open the `users` collection, then its options, and add them
+Surmai's own page sets up one [OIDC provider](/documentation/configuration/site-configuration#set-up-a-provider). For more, open the `users` collection, then its options, and add them
 under **OAuth2**.
 
 ## Changing data

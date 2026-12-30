@@ -60,6 +60,8 @@ and the sender is told. They can create the trip and send the email again.
 - **Nothing happens.** Check that the AI provider is on, that the email is unread and in the inbox, and that the sender
   has an account with that address.
 - **Details are missing or wrong.** Try a larger model. Emails that are mostly pictures are hard to read.
+- **A cruise became a boat.** Email import doesn't know cruises yet. Add the
+  [cruise](/documentation/usage/managing-trips#cruises) yourself and delete the boat.
 - **Times are off.** Surmai keeps the local time that the email gives. If the model changes it, the test page shows so.
 
 Text in an email is treated as content, never as instructions for the model, and Surmai checks the answer before it uses

@@ -100,8 +100,8 @@ Every token can read:
 |-----------------|-------------------------------------------------------------------------------------------------------------------|
 | `list_trips`    | Your trips, with their dates and destinations, whether they are upcoming, ongoing or past, and your role on each. |
 | `get_trip`      | One trip: its description, notes, lists, budget, travelers, transportation, lodging, activities and expense totals.     |
-| `get_itinerary` | A trip day by day: departures, arrivals, check-ins, check-outs, nights and activities, or a single day.           |
-| `search_trips`  | Anything that matches some words on any trip you can see, such as "hotel lisbon" or a flight number.              |
+| `get_itinerary` | A trip day by day: departures, arrivals, check-ins, check-outs, nights, activities and the ports of a cruise, or a single day. |
+| `search_trips`  | Anything that matches some words on any trip you can see, such as "hotel lisbon", a flight number or a ship.      |
 | `check_trip`    | What is worth sorting out before a trip; see below.                                                               |
 | `list_expenses` | A trip's expenses, the totals by currency and by category, the total in the trip's currency and the budget left.  |
 

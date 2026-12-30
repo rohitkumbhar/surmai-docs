@@ -11,7 +11,7 @@ Surmai works without a mail server. With one, it can send:
 - links to verify an email address
 - links to reset a forgotten password
 
-Turn on **SMTP Settings** under **Site Settings → Sign-in & email**.
+Turn on **SMTP Settings** under **Site Settings → Mail server**.
 
 | Setting | What to enter |
 |---|---|

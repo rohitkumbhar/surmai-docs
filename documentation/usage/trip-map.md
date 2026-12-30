@@ -11,6 +11,7 @@ The **Map** tab of a trip shows where you are going, and how you get from one pl
 
 - **Whole trip** has your destinations in order, with the flights, trains and drives between them.
 - **A destination** shows what you have planned there. Select its number on the map, or its name in the list.
+- **A cruise** goes through its ports. A port that isn't a destination has an anchor. Select it to see its times.
 - **Not on the map** lists the entries without a place. Edit one and pick a destination or an airport to show it.
 - **The buttons on the map** show where you are and, on a computer, open it on the full screen.
 

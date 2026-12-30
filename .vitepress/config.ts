@@ -69,6 +69,7 @@ export default defineConfig({
           { text: "Finding your way around", link: "/documentation/usage/finding-your-way" },
           { text: "Planning a trip", link: "/documentation/usage/managing-trips" },
           { text: "Trip map", link: "/documentation/usage/trip-map" },
+          { text: "AirTrail", link: "/documentation/usage/airtrail" },
           { text: "Lists and notes", link: "/documentation/usage/lists-and-notes" },
           { text: "Itinerary, PDF and calendar", link: "/documentation/usage/calendar-integration" },
           { text: "Trip journal", link: "/documentation/usage/trip-journal" },

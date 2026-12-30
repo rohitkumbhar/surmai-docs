@@ -10,6 +10,7 @@ description: Guides to planning, sharing and taking your trips with Surmai
 - [Finding your way around](/documentation/usage/finding-your-way)
 - [Planning a trip](/documentation/usage/managing-trips)
 - [Trip map](/documentation/usage/trip-map)
+- [Flights from and to AirTrail](/documentation/usage/airtrail)
 - [Lists and notes](/documentation/usage/lists-and-notes)
 - [Itinerary, PDF and calendar](/documentation/usage/calendar-integration)
 - [Expenses](/documentation/usage/expense-tracking)
